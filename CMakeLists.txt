@@ -1,4 +1,4 @@
-# template_floor: Timber floors: the parabolic rib floor on four columns, and floors on two beams, a template of wood (https://github.com/petrasvestartas/wood).
+# template_floor: Vaulted and flat floors: the vaulted rib floor on four columns, and flat floors on two beams, a template of wood (https://github.com/petrasvestartas/wood).
 #
 # Built two ways:
 #   - inside wood, as the submodule wood/templates/floor: wood is configured already and builds this

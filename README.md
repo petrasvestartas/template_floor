@@ -1,7 +1,7 @@
 # template_floor
 
-Timber floors: the parabolic rib floor on four columns, and floors on two beams. A template of [wood](https://github.com/petrasvestartas/wood), the timber joinery library: its code
-lives here, its documentation in wood's docs: [Floor](https://petrasvestartas.github.io/wood/templates_floor.html) · [Timber Floors](https://petrasvestartas.github.io/wood/templates_timber_floor.html).
+Vaulted and flat floors: the vaulted rib floor on four columns, and flat floors on two beams. A template of [wood](https://github.com/petrasvestartas/wood), the timber joinery library: its code
+lives here, its documentation in wood's docs: [Vaulted Floor](https://petrasvestartas.github.io/wood/templates_floor.html) · [Flat Floors](https://petrasvestartas.github.io/wood/templates_timber_floor.html).
 
 ## Build and run on its own
 
